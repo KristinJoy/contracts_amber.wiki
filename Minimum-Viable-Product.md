@@ -1,8 +1,7 @@
 ### MVP
 
 * The goal of this project is to create a user interface for people to interact with the Etherium blockchain via smart contracts.  
-* Users can deploy and use smart contracts without having to programmatically code the contracts.
-* The contracts will be deployed as "factories" to the Etherium blockchain.  
+* Users can deploy and use smart contracts without having to programmatically code the contracts. 
 * There will be two templated contracts to interact with:
 
       1. A service contract that allows two users to enter into an agreement with
