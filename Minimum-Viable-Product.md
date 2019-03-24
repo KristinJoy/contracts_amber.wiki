@@ -12,7 +12,7 @@
          will be released.
 
       2. An automated contract that allows you to hold money for a rainy day in 
-         whichever city you specify. Once the weather report shows that it’s raining, 
+         Missoula. Once the weather report shows that it’s raining, 
          the money is transferred into the users account.
 
 
