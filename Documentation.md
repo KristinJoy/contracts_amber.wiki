@@ -1,4 +1,4 @@
-* This app requires you have a MetaMask account.
+* This dashboard requires you have a MetaMask account.
 
 * You will need to npm install.
 
